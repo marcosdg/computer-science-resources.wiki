@@ -1,6 +1,6 @@
 # Academic Disciplines
-* Arts
-* Engineering
+* [Arts] (https://github.com/marcosdg/computer-science-resources/wiki/Arts#arts)
+* [Engineering] (https://github.com/marcosdg/computer-science-resources/wiki/Engineering#engineering)
 * Languages
 * Sciences
 
