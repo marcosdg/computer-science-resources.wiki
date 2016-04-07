@@ -1,8 +1,8 @@
 # Academic Disciplines
-* [Arts] (https://github.com/marcosdg/computer-science-resources/wiki/Arts#arts)
+* Applied Computer Science
 * [Engineering] (https://github.com/marcosdg/computer-science-resources/wiki/Engineering#engineering)
 * Languages
-* Sciences
+* Theoretical Computer Science
 
 # Tools and Software
 * GNU
